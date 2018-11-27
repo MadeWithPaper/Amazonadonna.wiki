@@ -13,6 +13,7 @@ First run `npm install`
 
 To build the files, run `npm run build` which will transpile `server.ts` to `server.js`, which can be ran with `node ./dist/server.js`. (Or run `npm run start:prod` to do this for you, with the `PROD` env variable set to `true`)
 
+
 ## Debugging in VS Code
 
 -   Run `npm start` in a terminal
