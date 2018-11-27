@@ -42,6 +42,7 @@ The following is a list of optional dev tooling that I included to help my workf
 - The testing framework is included in the Gradle build files so no other setup required.
 
 
+
 # Build Environment
 ## npm
 - Build environment for backend server/connection to database. No setup required.
