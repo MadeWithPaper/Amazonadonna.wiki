@@ -36,10 +36,14 @@ The following is a list of optional dev tooling that I included to help my workf
 ## NodeJS (Web App)
 ## DynamoDB (Database)
 ## Android Studio (UI)
+- Download Android Studio from [here](https://developer.android.com/studio/).
 ## Espresso (UI Testing)
+- The testing framework is included in the Gradle build files so no other setup required.
 
 
 # Build Environment
-gradle
-
+## Gradle
+- Gradle is already installed in the repo. No setup required.
+## Travis
+- Travis is linked to this Github repo so no individual setup required. Will build on all push/merge actions.
 
