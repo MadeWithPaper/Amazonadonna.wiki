@@ -35,7 +35,7 @@ The following is a list of optional dev tooling that I included to help my workf
 # Components
 ## AWS EC2 (Web Service)
 - Web service which provides cloud computing capacity. 
-- Used as a server to handle internal API calls and DynamoDB interaction.
+- Used as a server to handle internal API calls from the front end to DynamoDB.
 - Learn more [here](https://aws.amazon.com/ec2/).
 ## NodeJS (Web App)
 ## DynamoDB (Database)
