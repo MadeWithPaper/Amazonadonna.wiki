@@ -42,8 +42,10 @@ The following is a list of optional dev tooling that I included to help my workf
 
 
 # Build Environment
+## npm
+- Build environment for backend server/connection to database. No setup required.
 ## Gradle
-- Gradle is already installed in the repo. No setup required.
+- Build environment for frontend with Android Studio in Kotlin. No setup required.
 ## Travis
 - Travis is linked to this Github repo so no individual setup required. Will build on all push/merge actions.
 
