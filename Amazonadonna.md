@@ -35,6 +35,9 @@ The following is a list of optional dev tooling that I included to help my workf
 # Components
 ## AWS EC2 (Web Service)
 ## NodeJS (Web App)
+- Javascript backend for RESTful API routes.
+- Allows our front end to interface with our database.
+- Uses express to set up routes, and aws-sdk to query and post to the database.
 ## DynamoDB (Database)
 - NoSQL database hosted on AWS. Learn more [here](https://aws.amazon.com/dynamodb/).
 - Entries are stored as JSON objects and can be queried using the primary key or Global Secondary Indexes.
