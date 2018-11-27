@@ -36,6 +36,9 @@ The following is a list of optional dev tooling that I included to help my workf
 ## AWS EC2 (Web Service)
 ## NodeJS (Web App)
 ## DynamoDB (Database)
+- NoSQL database hosted on AWS. Learn more [here](https://aws.amazon.com/dynamodb/).
+- Entries are stored as JSON objects and can be queried using the primary key or Global Secondary Indexes.
+- Accessed for read/write on AWS EC2.
 ## Android Studio (UI)
 - Download Android Studio from [here](https://developer.android.com/studio/).
 ## Espresso (UI Testing)
