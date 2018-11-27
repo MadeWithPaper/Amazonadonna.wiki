@@ -1,5 +1,5 @@
 # Getting Started
-First you'll need to install [Node](https://nodejs.org)
+First you'll need to install [Node](https://nodejs.org). These instructions should work for both Mac OS and Windows.
 
 ## Starting your server
 
