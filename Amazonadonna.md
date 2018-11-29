@@ -40,7 +40,7 @@ The following is a list of optional dev tooling that I included to help my workf
 ## NodeJS (Web App)
 - Open-source JavaScript run-time environment which executes JavaScript outside of browser 
 - Used to implement custom APIs hosted on EC2
-- Learn more [here] (https://nodejs.org/)
+- Learn more [here](https://nodejs.org/).
 ## DynamoDB (Database)
 - NoSQL database hosted on AWS. Learn more [here](https://aws.amazon.com/dynamodb/).
 - Entries are stored as JSON objects and can be queried using the primary key or Global Secondary Indexes.
